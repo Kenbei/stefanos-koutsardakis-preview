@@ -1,0 +1,99 @@
+{
+  "name": "Stefanos Koutsardakis",
+  "tagline": "Producer · Location Manager · Writer",
+  "company": "Chaotic Good Productions",
+  "companyCity": "Athens, Greece",
+  "bio": {
+    "short": "Greek producer based in Athens. From Kozani to London film school, then back home in 2010 — climbing from Production Assistant to Producer on international features with Linklater, Gyllenhaal, Rian Johnson and Cito Filomarino.",
+    "long": "Born and raised in Kozani, Northern Greece. Studied film in London. Returned to Greece in 2010 and has been working on national and international productions ever since, moving through every rung of the production department — Production Assistant, 3rd AD, Location Manager, Production Supervisor and now Producer. In 2023 founded Chaotic Good Productions in Athens. First produced feature, 'Patty Is Such a Girly Name' (dir. Giorgos Georgopoulos), premiered at the Thessaloniki International Film Festival in 2025, co-produced with Faliro House Productions and Blonde Audiovisual Productions."
+  },
+  "films": [
+    {
+      "title": "Patty Is Such a Girly Name",
+      "year": 2025,
+      "director": "Giorgos Georgopoulos",
+      "role": "Producer",
+      "poster": "patty.jpg",
+      "note": "Chaotic Good × Faliro House × Blonde. TIFF Agora Works in Progress. First feature as lead producer.",
+      "accent": "#c84a3f"
+    },
+    {
+      "title": "Glass Onion: A Knives Out Mystery",
+      "year": 2022,
+      "director": "Rian Johnson",
+      "role": "Location Manager (Greece unit)",
+      "poster": "glass-onion.jpg",
+      "note": "Netflix. Shot across the Greek islands.",
+      "accent": "#d9a441"
+    },
+    {
+      "title": "The Lost Daughter",
+      "year": 2021,
+      "director": "Maggie Gyllenhaal",
+      "role": "Supervising Producer (Greece)",
+      "poster": "lost-daughter.jpg",
+      "note": "Two Academy Award nominations. Filmed on Spetses.",
+      "accent": "#2d5b4b"
+    },
+    {
+      "title": "Beckett",
+      "year": 2021,
+      "director": "Ferdinando Cito Filomarino",
+      "role": "Supervising Producer / Location",
+      "poster": "beckett.jpg",
+      "note": "Netflix. Guided the director across Athens, Ioannina, Trikala.",
+      "accent": "#6b3a2e"
+    },
+    {
+      "title": "Digger",
+      "year": 2020,
+      "director": "Georgis Grigorakis",
+      "role": "Cast",
+      "poster": "digger.jpg",
+      "note": "Greek drama. Berlinale 2020.",
+      "accent": "#3a3a2d"
+    },
+    {
+      "title": "Before Midnight",
+      "year": 2013,
+      "director": "Richard Linklater",
+      "role": "Crew",
+      "poster": "before-midnight.jpg",
+      "note": "Sony Pictures Classics. Shot in the Peloponnese.",
+      "accent": "#b38457"
+    },
+    {
+      "title": "Χρυσά Βαστά (Golden Basts)",
+      "year": 2024,
+      "director": "—",
+      "role": "Writer",
+      "poster": null,
+      "note": "In development.",
+      "accent": "#a68c4b"
+    }
+  ],
+  "collaborators": [
+    "Richard Linklater",
+    "Maggie Gyllenhaal",
+    "Rian Johnson",
+    "Ferdinando Cito Filomarino",
+    "Christos V. Konstantakopoulos (Faliro House)",
+    "Giorgos Georgopoulos"
+  ],
+  "journey": [
+    { "year": "—",     "label": "Kozani, Northern Greece — born & raised" },
+    { "year": "—",     "label": "Film school, London" },
+    { "year": 2010,    "label": "Returned to Greece — started as Production Assistant" },
+    { "year": "2013+", "label": "Location work on international features" },
+    { "year": "2021+", "label": "Supervising Producer on Netflix / studio productions" },
+    { "year": 2023,    "label": "Founded Chaotic Good Productions, Athens" },
+    { "year": 2025,    "label": "Debut feature as lead producer: Patty Is Such a Girly Name" }
+  ],
+  "contact": {
+    "email": "contact@chaoticgood.gr",
+    "note": "Placeholder — update before handing off.",
+    "imdb": "https://www.imdb.com/name/nm4801572/",
+    "linkedin": "https://gr.linkedin.com/in/stefanos-koutsardakis-63178929b",
+    "instagram": "https://www.instagram.com/stephanoskoutsardakis/"
+  }
+}
