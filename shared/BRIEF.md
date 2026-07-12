@@ -7,7 +7,7 @@ Tier-1 GitHub Pages preview for a Greek film producer (40s, Athens-based, Chaoti
 - **EN only**. No language toggle.
 - **Mobile-first**. Must look great on 360px width up through 1920px.
 - `<meta name="robots" content="noindex, nofollow">` in every HTML file (preview disclaimer).
-- Include disclaimer footer: "Preview mockup — not final. Prepared by DELVIO."
+- Include a neutral company footer with the legal imprint (company details); no "prepared by" credit.
 - **Contact form** required — placeholder visual (no real submit). Must have:
   - Name, email, message inputs
   - Submit button

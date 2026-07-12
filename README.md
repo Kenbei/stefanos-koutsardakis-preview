@@ -1,7 +1,7 @@
 # Stefanos Koutsardakis — Portfolio Preview
 
-Three parallel design directions (mockup, not final) for a portfolio landing page.
-Prepared by **DELVIO**.
+Three parallel design directions for the portfolio / corporate landing page of
+Chaotic Good Productions Μονοπρόσωπη Ι.Κ.Ε.
 
 - **Noir** (`/noir/`) — Blade Runner / Matrix cinematic
 - **Editorial** (`/editorial/`) — Dune / coffee-table monograph
